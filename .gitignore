@@ -1,0 +1,5 @@
+# --- heom: dict build ---
+*.log
+.DS_Store
+
+
