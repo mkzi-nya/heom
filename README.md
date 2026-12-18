@@ -1,7 +1,4 @@
-只是用来存一下代码，防止弄丢罢了，反正除了我应该也没人会用这种东西  
-  
 作者qq[2450382239](https://qm.qq.com/q/UfEfmy7MEE)  
-可到[https://mkzi-nya.github.io/IME-Converter-web/index.html](https://mkzi-nya.github.io/IME-Converter-web/index.html)试用  
 是以鹤形为基础将形码部分改成仓颉改的输入法  
 比如鹤：鹤=hedn，仓：鹤=ogpym，加起来变成heom  
 code文件夹里是源文件，结构如下  
@@ -12,6 +9,4 @@ code文件夹里是源文件，结构如下
 - 4.txt是ok+仓颉码（替代原ok拼字）  
 - 5.txt是我自己的码表  
 - yaml是rime的文件
-带\_s的是排序后的，带\_s\_1的是颠倒tab符前后的顺序  
-
-Android 输入法已迁至 [ime_app](https://github.com/mkzi-nya/ime_app)。
+Android 可直接使用 [ime_app](https://github.com/mkzi-nya/ime_app)
