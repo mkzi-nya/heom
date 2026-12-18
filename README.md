@@ -13,3 +13,5 @@ code文件夹里是源文件，结构如下
 - 5.txt是我自己的码表  
 - yaml是rime的文件
 带\_s的是排序后的，带\_s\_1的是颠倒tab符前后的顺序  
+
+Android 输入法已迁至 [ime_app](https://github.com/mkzi-nya/ime_app)。
